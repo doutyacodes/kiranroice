@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KIRAN ROICE</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --max-width: 1100px;
+            --bg-main: #fafafa;
+            --bg-alt: #ffffff;
+            --text-main: #222;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, "Times New Roman", serif;
+            line-height: 1.6;
+            color: var(--text-main);
+            background: var(--bg-main);
+        }
+
+        /* Header */
+        header {
+            background: var(--bg-alt);
+            border-bottom: 1px solid #e0e0e0;
+            padding: 16px 24px;
+        }
+
+        nav {
+            max-width: var(--max-width);
+            margin: auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: bold;
+            margin-left: 16px;
+        }
+
+        nav .links {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        /* Sections */
+        section {
+            padding: 70px 24px;
+            background: var(--bg-main);
+        }
+
+        section:nth-of-type(even) {
+            background: var(--bg-alt);
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: auto;
+        }
+
+        h1, h2 {
+            margin-bottom: 20px;
+        }
+
+        /* Hero */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .hero img {
+            max-width: 320px;
+            width: 100%;
+            height: auto;
+        }
+
+        /* Books */
+        .books {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 32px;
+            margin-top: 30px;
+        }
+
+        .book {
+            text-align: center;
+        }
+
+        .book img {
+            width: 100%;
+            max-width: 220px;
+            height: auto;
+            margin-bottom: 12px;
+        }
+
+        /* Contact */
+        .contact a {
+            color: var(--text-main);
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--bg-alt);
+            border-top: 1px solid #e0e0e0;
+            text-align: center;
+            padding: 24px;
+            font-size: 14px;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav .links a {
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <strong>Kiran Roice</strong>
+        <div class="links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#books">Books</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<!-- Home -->
+<section id="home">
+    <div class="container hero">
+        <div>
+            <h1>Kiran Roice</h1>
+            <p>
+               Author & Entrepreneur
+            </p>
+			<p>
+               <a href="https://www.amazon.com/stores/Kiran-Roice/author/B0GHFHCQXP"> Amazon Bio</a>
+            </p>
+        </div>
+        <img src="kirro.png" alt="Author photo">
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <div class="container">
+        <h2>About</h2>
+        <p>
+            <strong>Kiran Roice</strong> is an entrepreneur and author whose work explores how
+            people, places, systems, and time quietly shape everyday life. His writing examines
+            the structures—both visible and unseen—that influence how individuals move through
+            the world.
+        </p>
+
+        <p>
+            He has founded and worked across multiple ventures and has been recognised through
+            various entrepreneurial programmes, including certification under the
+            United Nations–backed Empretec framework. These professional experiences, alongside
+            personal journeys, have shaped a sustained interest in how systems take root, endure,
+            and exert influence—both externally in society and internally within the self.
+        </p>
+
+        <p>
+            Beyond books, his work extends into independent papers and conceptual explorations
+            that examine recurring patterns across social, cultural, and institutional systems.
+            Much of this work focuses on the spaces between intention and outcome, and on the
+            quiet forces that persist across time.
+        </p>
+
+        <p>
+            At the time of publishing, he is developing literary work across three ongoing series:
+        </p>
+
+        <ul>
+            <p>
+                <strong>Things We Don’t See</strong> — examines the patterns and arrangements
+                that quietly structure the environments people inhabit and move through.
+            </p>
+            <p>
+                <strong>Things We Don’t Talk About</strong> — explores unspoken tensions,
+                pauses, and contradictions that shape inner life and personal relationships.
+            </p>
+            <p>
+                <strong>The Kerala Series</strong> — reflects on place, history, and cultural
+                continuity through geography, memory, and architecture.
+            </p>
+        </ul>
+
+        <p>
+            In addition to these series, he has published a standalone work of fiction,
+            <strong>Between Missions</strong>, a psychological short story.
+        </p>
+
+        <p>
+            His interests include history, architecture, whisky, and motorsports.
+            He is from Kottayam, Kerala.
+        </p>
+    </div>
+</section>
+
+<!-- Books -->
+<section id="books">
+    <div class="container">
+        <h2>Books</h2>
+
+        <div class="books">
+            <div class="book">
+                <a href="https://www.amazon.com/Between-Missions-Psychological-Short-Story-ebook/dp/B0GHBDVDWN"><img src="BETWEEN MISSIONS png.png" alt="Book cover"></a>
+                <a href="https://www.amazon.com/Between-Missions-Psychological-Short-Story-ebook/dp/B0GHBDVDWN"><h3>Between Missions</h3></a>
+                <p>A Psychological Short Story</p>
+            </div>
+
+            
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <div class="container contact">
+        <h2>Contact</h2>
+        <p>
+            For speaking engagements, media inquiries, or general correspondence:
+        </p>
+        hello@kiranroice.com
+    </div>
+</section>
+
+<footer>
+    © 2026 Kiran Roice
+</footer>
+
+</body>
+</html>
